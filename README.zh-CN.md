@@ -134,6 +134,8 @@ npm run build
 
 ## 致谢与许可证
 
-PlainMemo 将存储模型改为“一条笔记一个 Markdown 文件”：不依赖 Daily Notes 或月度归档，递归扫描用户配置的一个或多个文件夹，并使用 `<正文首行>_YYMMDDHHmm.md` 作为文件名。PlainMemo 保留原有版权与许可证声明；详情见 [LICENSE](LICENSE)。
+感谢 BanyanSo 和 Knomo 的贡献者开发并开源这款 Obsidian 插件，为 PlainMemo 奠定了基础。PlainMemo 是 Knomo 的非官方分支，基于采用 MIT 许可证发布的 [873abe7](https://github.com/BanyanSo/knomo/commit/873abe726e66b335ae13fb8e84173604a33d57fe) 提交继续开发。
+
+PlainMemo 将存储模型改为“一条笔记一个 Markdown 文件”：不依赖 Daily Notes 或月度归档，递归扫描用户配置的一个或多个文件夹，并使用 `<正文首行>_YYMMDDHHmm.md` 作为文件名。PlainMemo 采用 MIT 许可证分发，并在 [LICENSE](LICENSE) 中保留 Knomo 的原始版权和 MIT 许可声明。
 
 PlainMemo 使用了 CodeMirror 6、Lezer 及其相关组件，采用 MIT 许可证。Copyright (C) 2016-2024 by Marijn Haverbeke and others。完整的第三方版权与许可证声明请见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
