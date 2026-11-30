@@ -1963,6 +1963,12 @@ body .workspace-leaf-content[data-type="plain-memo-view"] .plain-memo-plugin.is-
 	outline: 0;
 }
 
+/* Keep the document geometry in sync with CodeMirror's scrolling and caret placement. */
+.plain-memo-plugin .plain-memo-rich-editor-host > .cm-editor > .cm-scroller {
+	max-height: 480px;
+	overflow-y: auto;
+}
+
 .plain-memo-plugin .plain-memo-rich-editor-host > .cm-editor > .cm-scroller,
 .plain-memo-plugin .plain-memo-code-mirror-editor.cm-content,
 .plain-memo-plugin .plain-memo-code-mirror-editor .cm-line {
@@ -1975,6 +1981,8 @@ body .workspace-leaf-content[data-type="plain-memo-view"] .plain-memo-plugin.is-
 
 .plain-memo-plugin .plain-memo-code-mirror-editor.cm-content {
 	min-height: 44px;
+	max-height: none;
+	overflow: visible;
 	padding: 0;
 	color: var(--plain-memo-body-text);
 	caret-color: var(--plain-memo-body-text);
